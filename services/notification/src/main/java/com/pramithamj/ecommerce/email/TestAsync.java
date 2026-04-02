@@ -1,16 +1,14 @@
 package com.pramithamj.ecommerce.email;
-
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
-@Component
-public class TestAsync {
-	@Autowired
-	EmailService service;
-	
-	public TestAsync() {
-		System.out.println(Thread.currentThread().getName());
-		service.test();
-	}
-
-}
+//@Component
+//public class TestAsync {
+//	private final EmailService service;
+//	
+//	public TestAsync(EmailService service) {
+//		this.service=service;
+//		System.out.println("Test Async:"+Thread.currentThread().getName());
+//		service.test();
+//	}
+//
+//}

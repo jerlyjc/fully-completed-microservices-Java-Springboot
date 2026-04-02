@@ -26,10 +26,10 @@ import static java.nio.charset.StandardCharsets.UTF_8;
 @RequiredArgsConstructor
 public class EmailService {
 	
-	@Async
-	public void test() {
-	    System.out.println(Thread.currentThread().getName());
-	}
+//	@Async
+//	public void test() {
+//	    System.out.println("Email Service: "+Thread.currentThread().getName());
+//	}
 
     private final JavaMailSender mailSender;
     private final SpringTemplateEngine templateEngine;
